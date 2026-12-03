@@ -1,0 +1,44 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Run daily at 02:17 UTC (10:17 Asia/Shanghai)
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: true
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_profile_svgs.py
+
+      - name: Commit updated assets if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/)" ]; then
+            echo "No changes in profile stats."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore: update profile stats SVGs"
+          git push

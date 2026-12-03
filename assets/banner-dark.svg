@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" fill="none" role="img" aria-label="Hi, I'm song (mujinsong)">
+  <title>Hi, I'm song (mujinsong)</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111421"/>
+      <stop offset="100%" stop-color="#171429"/>
+    </linearGradient>
+    <radialGradient id="glowTopRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 34) rotate(135) scale(310 220)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBottomLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(115 186) rotate(-20) scale(260 140)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="40" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#A78BFA" fill-opacity="0.13"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="858" height="194" rx="16"/>
+    </clipPath>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse {
+        animation: pulseDot 3.2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="858" height="194" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="858" height="194" fill="url(#dots)"/>
+    <rect x="1" y="1" width="858" height="194" fill="url(#glowTopRight)"/>
+    <rect x="1" y="1" width="858" height="194" fill="url(#glowBottomLeft)"/>
+
+    <!-- Minimalist AI Data Pipeline & System Constellation (x: 615..826) -->
+    <g>
+      <!-- Subtle curved flow paths -->
+      <path d="M636 52 C676 52, 686 98, 722 98" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.6" fill="none"/>
+      <path d="M622 98 C662 98, 682 98, 722 98" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.6" fill="none"/>
+      <path d="M636 144 C676 144, 686 98, 722 98" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.6" fill="none"/>
+      <path d="M722 98 C758 98, 766 68, 804 68" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.6" fill="none"/>
+      <path d="M722 98 C758 98, 766 128, 804 128" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1.6" fill="none"/>
+
+      <!-- Outer ambient halo on hub -->
+      <circle cx="722" cy="98" r="24" fill="#8B5CF6" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle cx="722" cy="98" r="12" fill="#161B22" stroke="#A78BFA" stroke-width="1.8"/>
+      <circle cx="722" cy="98" r="4.5" fill="#A78BFA"/>
+
+      <!-- Input nodes -->
+      <circle cx="636" cy="52" r="5" fill="#161B22" stroke="#8B5CF6" stroke-width="1.6"/>
+      <circle cx="622" cy="98" r="5" fill="#161B22" stroke="#818CF8" stroke-width="1.6"/>
+      <circle cx="636" cy="144" r="5" fill="#161B22" stroke="#8B5CF6" stroke-width="1.6"/>
+
+      <!-- Output nodes -->
+      <circle cx="804" cy="68" r="6" fill="#161B22" stroke="#38BDF8" stroke-width="1.8"/>
+      <circle cx="804" cy="68" r="2.2" fill="#38BDF8"/>
+      <circle cx="804" cy="128" r="6" fill="#161B22" stroke="#34D399" stroke-width="1.8"/>
+      <circle cx="804" cy="128" r="2.2" fill="#34D399"/>
+    </g>
+
+    <!-- Eyebrow Pill -->
+    <rect x="40" y="24" width="188" height="24" rx="12" fill="#2E1065" fill-opacity="0.75" stroke="#5B21B6" stroke-width="1"/>
+    <circle cx="55" cy="36" r="3.5" fill="#A78BFA" class="pulse"/>
+    <text x="66" y="40" fill="#DDD6FE" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">MUJINSONG · ENGINEER</text>
+
+    <!-- Main Greeting -->
+    <text x="40" y="94" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.6">Hi, I&#39;m <tspan fill="#A78BFA">song</tspan></text>
+    <rect x="40" y="104" width="140" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+    <!-- Bio Tagline -->
+    <text x="40" y="128" fill="#9EA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">The world opens itself before those with noble hearts</text>
+
+    <!-- Focus Area Pills -->
+    <rect x="40" y="144" width="88" height="26" rx="13" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <circle cx="54" cy="157" r="3" fill="#8B5CF6"/>
+    <text x="64" y="161" fill="#D0D7DE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Backend</text>
+    <rect x="138" y="144" width="134" height="26" rx="13" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <circle cx="152" cy="157" r="3" fill="#818CF8"/>
+    <text x="162" y="161" fill="#D0D7DE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">AI Data Pipeline</text>
+    <rect x="282" y="144" width="132" height="26" rx="13" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <circle cx="296" cy="157" r="3" fill="#38BDF8"/>
+    <text x="306" y="161" fill="#D0D7DE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">AI Applications</text>
+    <rect x="424" y="144" width="118" height="26" rx="13" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <circle cx="438" cy="157" r="3" fill="#34D399"/>
+    <text x="448" y="161" fill="#D0D7DE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">AI Evaluation</text>
+  </g>
+
+  <rect x="1" y="1" width="858" height="194" rx="16" stroke="#30363D" stroke-width="1"/>
+</svg>
