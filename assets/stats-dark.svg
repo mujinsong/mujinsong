@@ -27,7 +27,7 @@
     <rect x="217" y="66" width="180" height="60" rx="10" fill="#161B22" stroke="#262C36" stroke-width="1"/>
     <g transform="translate(231, 77)"><circle cx="7" cy="7" r="2.6" stroke="#A78BFA" stroke-width="1.6" fill="none"/><line x1="1" y1="7" x2="4.4" y2="7" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round"/><line x1="9.6" y1="7" x2="13" y2="7" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round"/></g>
     <text x="251" y="88" fill="#9EA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">All-Time Commits</text>
-    <text x="231" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">475</text>
+    <text x="231" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">480</text>
     <rect x="25" y="138" width="180" height="60" rx="10" fill="#161B22" stroke="#262C36" stroke-width="1"/>
     <g transform="translate(39, 149)"><path d="M2.5 2.2A1.2 1.2 0 0 1 3.7 1h7.8v10.2H3.7a1.2 1.2 0 0 0-1.2 1.2V2.2z" stroke="#38BDF8" stroke-width="1.4" fill="none"/><path d="M2.5 11.4A1.2 1.2 0 0 1 3.7 10.2h7.8V13H3.7a1.2 1.2 0 0 1-1.2-1.2v-.4z" stroke="#38BDF8" stroke-width="1.4" fill="none"/></g>
     <text x="59" y="160" fill="#9EA7B3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Public Repos</text>
@@ -39,7 +39,7 @@
 
     <!-- Footer -->
     <text x="25" y="219" fill="#7D8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">github.com/mujinsong</text>
-    <text x="397" y="219" text-anchor="end" fill="#7D8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">6 followers · 510 contribs</text>
+    <text x="397" y="219" text-anchor="end" fill="#7D8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">6 followers · 515 contribs</text>
   </g>
 
   <!-- Right Bento Card: Top Languages -->
@@ -57,39 +57,39 @@
 
     <!-- Stacked Progress Bar -->
     <g clip-path="url(#langBarClip)">
-      <rect x="463.00" y="68" width="139.89" height="12" fill="#00ADD8"/>
-      <rect x="604.89" y="68" width="56.62" height="12" fill="#dea584"/>
-      <rect x="663.50" y="68" width="35.08" height="12" fill="#3572A5"/>
-      <rect x="700.58" y="68" width="33.16" height="12" fill="#7355dd"/>
-      <rect x="735.74" y="68" width="32.41" height="12" fill="#f1e05a"/>
-      <rect x="770.15" y="68" width="64.85" height="12" fill="#8b949e"/>
+      <rect x="463.00" y="68" width="137.48" height="12" fill="#00ADD8"/>
+      <rect x="602.48" y="68" width="56.99" height="12" fill="#dea584"/>
+      <rect x="661.47" y="68" width="43.24" height="12" fill="#3572A5"/>
+      <rect x="706.71" y="68" width="31.57" height="12" fill="#7355dd"/>
+      <rect x="740.28" y="68" width="30.89" height="12" fill="#f1e05a"/>
+      <rect x="773.16" y="68" width="61.84" height="12" fill="#8b949e"/>
     </g>
 
     <!-- Language Legend Grid -->
     <rect x="463" y="96" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="476" cy="110" r="4.2" fill="#00ADD8"/>
     <text x="487" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Go</text>
-    <text x="627" y="114" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">38.6%</text>
+    <text x="627" y="114" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">38.0%</text>
     <rect x="661" y="96" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="674" cy="110" r="4.2" fill="#dea584"/>
     <text x="685" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Rust</text>
-    <text x="825" y="114" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">15.6%</text>
+    <text x="825" y="114" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">15.7%</text>
     <rect x="463" y="132" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="476" cy="146" r="4.2" fill="#3572A5"/>
     <text x="487" y="150" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Python</text>
-    <text x="627" y="150" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">9.7%</text>
+    <text x="627" y="150" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">11.9%</text>
     <rect x="661" y="132" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="674" cy="146" r="4.2" fill="#7355dd"/>
     <text x="685" y="150" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">C#</text>
-    <text x="825" y="150" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">9.2%</text>
+    <text x="825" y="150" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">8.7%</text>
     <rect x="463" y="168" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="476" cy="182" r="4.2" fill="#f1e05a"/>
     <text x="487" y="186" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">JavaScript</text>
-    <text x="627" y="186" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">9.0%</text>
+    <text x="627" y="186" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">8.5%</text>
     <rect x="661" y="168" width="174" height="28" rx="8" fill="#161B22" stroke="#262C36" stroke-width="0.9"/>
     <circle cx="674" cy="182" r="4.2" fill="#8b949e"/>
     <text x="685" y="186" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Other</text>
-    <text x="825" y="186" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">17.9%</text>
+    <text x="825" y="186" text-anchor="end" fill="#9EA7B3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500">17.1%</text>
 
     <!-- Footer -->
     <text x="463" y="219" fill="#7D8590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Weighted by repository bytes</text>
